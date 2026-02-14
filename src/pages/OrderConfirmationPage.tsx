@@ -9,7 +9,7 @@ export default function OrderConfirmationPage() {
   const whatsappMessage = encodeURIComponent(
     `Hi! I just placed order ${orderId}. Can you confirm the delivery time?`
   );
-  const whatsappUrl = `https://wa.me/27000000000?text=${whatsappMessage}`;
+  const whatsappUrl = `https://wa.me/27826141913?text=${whatsappMessage}`;
 
   return (
     <div className="min-h-screen flex items-center justify-center py-12">

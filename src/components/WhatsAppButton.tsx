@@ -9,7 +9,7 @@ interface WhatsAppButtonProps {
 const INSTAGRAM_URL = 'https://www.instagram.com/dank.connectionsza';
 
 export function WhatsAppButton({ 
-  phoneNumber = '27000000000', 
+  phoneNumber = '27826141913', 
   message = 'Hi! I would like to place an order.'
 }: WhatsAppButtonProps) {
   const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
